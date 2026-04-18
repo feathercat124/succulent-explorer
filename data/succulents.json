@@ -1,0 +1,707 @@
+[
+  {
+    "name": "Aloe Vera",
+    "fact": "Aloe vera stores water in its thick leaves and is often used in skin-care gels.",
+    "image_url": "static/images/aloe-vera.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Aloe_vera"
+  },
+  {
+    "name": "Jade Plant",
+    "fact": "Jade plants can live for many years and become tiny tree-like houseplants.",
+    "image_url": "static/images/jade-plant.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Crassula_ovata"
+  },
+  {
+    "name": "Zebra Haworthia",
+    "fact": "This succulent has white stripes that look like zebra lines.",
+    "image_url": "static/images/zebra-haworthia.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Haworthiopsis_attenuata"
+  },
+  {
+    "name": "Echeveria",
+    "fact": "Echeveria leaves grow in a rose-like spiral shape called a rosette.",
+    "image_url": "static/images/echeveria.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Echeveria_elegans"
+  },
+  {
+    "name": "Burro's Tail",
+    "fact": "Its trailing stems are covered with plump leaves that can fall off easily.",
+    "image_url": "static/images/burro-s-tail.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Sedum_morganianum"
+  },
+  {
+    "name": "Snake Plant",
+    "fact": "Snake plants are hardy and can handle low light better than many other plants.",
+    "image_url": "static/images/snake-plant.jpg"
+  },
+  {
+    "name": "String of Pearls",
+    "fact": "This plant has bead-like leaves that help it store water.",
+    "image_url": "string_of_pearls.jpeg"
+  },
+  {
+    "name": "Panda Plant",
+    "fact": "Panda plant has fuzzy leaves with dark tips that look like tiny paws.",
+    "image_url": "panda_plant.jpeg"
+  },
+  {
+    "name": "Christmas Cactus",
+    "fact": "This cactus blooms in winter with bright pink or red flowers.",
+    "image_url": "static/images/christmas-cactus.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Schlumbergera"
+  },
+  {
+    "name": "Lithops",
+    "fact": "Lithops are tiny succulents known as living stones because they resemble pebbles.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithops_salicola_01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Category:Lithops"
+  },
+  {
+    "name": "Kalanchoe",
+    "fact": "Kalanchoe leaves are thick and fuzzy, and some varieties make clusters of flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_tomentosa.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Kalanchoe_tomentosa"
+  },
+  {
+    "name": "Sedum",
+    "fact": "Sedum succulents can form mats of tiny leaves and tolerate drought well.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_album_flowers.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Sedum"
+  },
+  {
+    "name": "Agave",
+    "fact": "Agave leaves grow in big rosettes and can store large amounts of water.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_americana.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Agave"
+  },
+  {
+    "name": "Sempervivum",
+    "fact": "Sempervivum are called hens and chicks because new rosettes grow around the mother plant.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sempervirum_tectorum1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Sempervivum"
+  },
+  {
+    "name": "Golden Barrel Cactus",
+    "fact": "This round cactus is yellow-green and looks like a tiny treasure chest.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Echinocactus_grusonii_1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Echinocactus_grusonii"
+  },
+  {
+    "name": "Paddle Plant",
+    "fact": "Paddle plants have flat, spoon-shaped leaves that can turn red at the edges.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_thyrsiflora_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Kalanchoe_thyrsiflora"
+  },
+  {
+    "name": "Aeonium",
+    "fact": "Aeonium grows rosettes on tall stems and has shiny leaves that can be green or purple.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeonium_arboreum_1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Aeonium_arboreum"
+  },
+  {
+    "name": "Euphorbia",
+    "fact": "Some Euphorbia succulents look like cacti, with thick stems that save water.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_obesa_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/Euphorbia_obesa"
+  },
+  {
+    "name": "Agave americana",
+    "fact": "Agave americana has large, sword-shaped leaves that form a dramatic rosette.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_americana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_americana"
+  },
+  {
+    "name": "Agave attenuata",
+    "fact": "Agave attenuata has soft, spineless leaves and a curved flower stalk.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_attenuata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_attenuata"
+  },
+  {
+    "name": "Agave parryi",
+    "fact": "Agave parryi forms compact blue-gray rosettes with sharp spines.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_parryi.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_parryi"
+  },
+  {
+    "name": "Agave victoriae-reginae",
+    "fact": "Agave victoriae-reginae has rigid leaves with white markings in a tight rosette.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_victoriae-reginae.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_victoriae-reginae"
+  },
+  {
+    "name": "Agave desmettiana",
+    "fact": "Agave desmettiana produces soft, arching leaves that can turn pink in bright light.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_desmettiana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_desmettiana"
+  },
+  {
+    "name": "Agave potatorum",
+    "fact": "Agave potatorum grows rounded, star-shaped rosettes that look like living sculptures.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_potatorum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_potatorum"
+  },
+  {
+    "name": "Agave filifera",
+    "fact": "Agave filifera has narrow leaves with fine thread-like filaments along the edges.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_filifera.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_filifera"
+  },
+  {
+    "name": "Aloe aristata",
+    "fact": "Aloe aristata is a small aloe with spotted leaves and soft white teeth.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloe_aristata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aloe_aristata"
+  },
+  {
+    "name": "Aloe brevifolia",
+    "fact": "Aloe brevifolia forms compact rosettes of triangular leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloe_brevifolia.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aloe_brevifolia"
+  },
+  {
+    "name": "Aloe humilis",
+    "fact": "Aloe humilis is a low-growing aloe with small spotted leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloe_humilis.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aloe_humilis"
+  },
+  {
+    "name": "Aloe polyphylla",
+    "fact": "Aloe polyphylla is famous for its dramatic spiral pattern of leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloe_polyphylla.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aloe_polyphylla"
+  },
+  {
+    "name": "Astrophytum asterias",
+    "fact": "Astrophytum asterias is a round star cactus with subtle white dots.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astrophytum_asterias.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Astrophytum_asterias"
+  },
+  {
+    "name": "Astrophytum ornatum",
+    "fact": "Astrophytum ornatum has ribs covered in white flecks and yellow flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astrophytum_ornatum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Astrophytum_ornatum"
+  },
+  {
+    "name": "Astrophytum myriostigma",
+    "fact": "Astrophytum myriostigma is smooth and spineless with a perfect star shape.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astrophytum_myriostigma.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Astrophytum_myriostigma"
+  },
+  {
+    "name": "Opuntia microdasys",
+    "fact": "Opuntia microdasys is a bunny ear cactus with fuzzy glochids on each pad.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_microdasys.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Opuntia_microdasys"
+  },
+  {
+    "name": "Opuntia basilaris",
+    "fact": "Opuntia basilaris has flat pads and pink flowers in spring.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_basilaris.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Opuntia_basilaris"
+  },
+  {
+    "name": "Opuntia engelmannii",
+    "fact": "Opuntia engelmannii is a spreading prickly pear with large pads.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_engelmannii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Opuntia_engelmannii"
+  },
+  {
+    "name": "Opuntia ficus-indica",
+    "fact": "Opuntia ficus-indica is the edible prickly pear cactus grown for pads and fruit.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Opuntia_ficus-indica"
+  },
+  {
+    "name": "Ferocactus latispinus",
+    "fact": "Ferocactus latispinus is a barrel cactus with wide hooked spines.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferocactus_latispinus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Ferocactus_latispinus"
+  },
+  {
+    "name": "Parodia magnifica",
+    "fact": "Parodia magnifica is a round blue-green cactus with golden spines.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Notocactus_magnificus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Parodia_magnifica"
+  },
+  {
+    "name": "Mammillaria spinosissima",
+    "fact": "Mammillaria spinosissima is a pincushion cactus covered in reddish spines.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mammillaria_spinosissima.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Mammillaria_spinosissima"
+  },
+  {
+    "name": "Mammillaria hahniana",
+    "fact": "Mammillaria hahniana is called the old lady cactus because of its woolly hairs.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mammillaria_hahniana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Mammillaria_hahniana"
+  },
+  {
+    "name": "Rebutia fiebrigii",
+    "fact": "Rebutia fiebrigii forms small clusters and blooms with bright orange flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebutia_fiebrigii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Rebutia_fiebrigii"
+  },
+  {
+    "name": "Echinopsis chamaecereus",
+    "fact": "Echinopsis chamaecereus is a finger cactus with clusters of tubular flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Echinopsis_chamaecereus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Echinopsis_chamaecereus"
+  },
+  {
+    "name": "Gymnocalycium mihanovichii",
+    "fact": "Gymnocalycium mihanovichii often appears grafted onto other cacti in bright colors.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gymnocalycium_mihanovichii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Gymnocalycium_mihanovichii"
+  },
+  {
+    "name": "Cereus peruvianus",
+    "fact": "Cereus peruvianus is a tall, columnar cactus with night-blooming flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cereus_peruvianus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Cereus_peruvianus"
+  },
+  {
+    "name": "Disocactus anguliger",
+    "fact": "Disocactus anguliger is known as the fishbone cactus for its zigzag stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disocactus_anguliger.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Disocactus_anguliger"
+  },
+  {
+    "name": "Epiphyllum oxypetalum",
+    "fact": "Epiphyllum oxypetalum is a night-blooming cactus with large fragrant white flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epiphyllum_oxypetalum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Epiphyllum_oxypetalum"
+  },
+  {
+    "name": "Hatiora gaertneri",
+    "fact": "Hatiora gaertneri is the Easter cactus that blooms in bright colors.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatiora_gaertneri.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Hatiora_gaertneri"
+  },
+  {
+    "name": "Rhipsalis baccifera",
+    "fact": "Rhipsalis baccifera is a shade-loving mistletoe cactus with trailing stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhipsalis_baccifera.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Rhipsalis_baccifera"
+  },
+  {
+    "name": "Ceropegia woodii",
+    "fact": "Ceropegia woodii is a vining succulent with heart-shaped leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceropegia_woodii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Ceropegia_woodii"
+  },
+  {
+    "name": "Crassula muscosa",
+    "fact": "Crassula muscosa is known as watch chain because of its dense branching stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_muscosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_muscosa"
+  },
+  {
+    "name": "Crassula perforata",
+    "fact": "Crassula perforata has stacked leaves that form a twisting geometric stem.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_perforata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_perforata"
+  },
+  {
+    "name": "Crassula tetragona",
+    "fact": "Crassula tetragona has upright stems with small triangular leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_tetragona.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_tetragona"
+  },
+  {
+    "name": "Crassula arborescens",
+    "fact": "Crassula arborescens is a shrub-like succulent with rounded blue-green leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_arborescens.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_arborescens"
+  },
+  {
+    "name": "Crassula capitella",
+    "fact": "Crassula capitella can turn bright red when it receives plenty of sun.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_capitella.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_capitella"
+  },
+  {
+    "name": "Crassula pellucida",
+    "fact": "Crassula pellucida has translucent leaf edges and trailing stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crassula_pellucida.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Crassula_pellucida"
+  },
+  {
+    "name": "Haworthia fasciata",
+    "fact": "Haworthia fasciata is the zebra succulent with white striped leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haworthia_fasciata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Haworthia_fasciata"
+  },
+  {
+    "name": "Haworthia limifolia",
+    "fact": "Haworthia limifolia has ridged leaves that form a slow-growing rosette.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haworthia_limifolia.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Haworthia_limifolia"
+  },
+  {
+    "name": "Haworthia cooperi",
+    "fact": "Haworthia cooperi has translucent leaf tips that look jewel-like.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haworthia_cooperi.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Haworthia_cooperi"
+  },
+  {
+    "name": "Haworthia truncata",
+    "fact": "Haworthia truncata has leaves that appear cut off at the top.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haworthia_truncata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Haworthia_truncata"
+  },
+  {
+    "name": "Haworthia cymbiformis",
+    "fact": "Haworthia cymbiformis has boat-shaped leaves with translucent windows.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haworthia_cymbiformis.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Haworthia_cymbiformis"
+  },
+  {
+    "name": "Gasteria bicolor",
+    "fact": "Gasteria bicolor has thick mottled leaves arranged in a fan.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gasteria_bicolor.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Gasteria_bicolor"
+  },
+  {
+    "name": "Gasteria carinata",
+    "fact": "Gasteria carinata has chunky, keeled leaves and bright flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gasteria_carinata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Gasteria_carinata"
+  },
+  {
+    "name": "Gasteria ellaphieae",
+    "fact": "Gasteria ellaphieae is a compact welcome addition to small succulent collections.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gasteria_ellaphieae.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Gasteria_ellaphieae"
+  },
+  {
+    "name": "Pachyphytum oviferum",
+    "fact": "Pachyphytum oviferum is called moonstones for its plump rounded leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachyphytum_oviferum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Pachyphytum_oviferum"
+  },
+  {
+    "name": "Pachyphytum hookeri",
+    "fact": "Pachyphytum hookeri has stacked leaves on thick stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachyphytum_hookeri.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Pachyphytum_hookeri"
+  },
+  {
+    "name": "Pachyveria glauca",
+    "fact": "Pachyveria glauca is a hybrid with powdery blue-green rosettes.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachyveria_glauca.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Pachyveria"
+  },
+  {
+    "name": "Graptopetalum paraguayense",
+    "fact": "Graptopetalum paraguayense is called ghost plant for its pale trailing rosettes.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Graptopetalum_paraguayense.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Graptopetalum_paraguayense"
+  },
+  {
+    "name": "Sedum spurium",
+    "fact": "Sedum spurium is a creeping succulent with colorful summer flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_spurium.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_spurium"
+  },
+  {
+    "name": "Sedum dasyphyllum",
+    "fact": "Sedum dasyphyllum forms a low mat of tiny round leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_dasyphyllum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_dasyphyllum"
+  },
+  {
+    "name": "Sedum pachyphyllum",
+    "fact": "Sedum pachyphyllum has thick, bean-shaped leaves that blush red in sunlight.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_pachyphyllum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_pachyphyllum"
+  },
+  {
+    "name": "Sedum praealtum",
+    "fact": "Sedum praealtum has trailing stems and chartreuse leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_praealtum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_praealtum"
+  },
+  {
+    "name": "Sedum nussbaumerianum",
+    "fact": "Sedum nussbaumerianum has rosettes of orange-tinged leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_nussbaumerianum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_nussbaumerianum"
+  },
+  {
+    "name": "Sedum reflexum",
+    "fact": "Sedum reflexum has needle-like leaves and bright yellow flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_reflexum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_reflexum"
+  },
+  {
+    "name": "Sedum album",
+    "fact": "Sedum album is a hardy mat-forming succulent with tiny white flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sedum_album.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sedum_album"
+  },
+  {
+    "name": "Sempervivum tectorum",
+    "fact": "Sempervivum tectorum is a hardy hens and chicks succulent with dense rosettes.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sempervivum_tectorum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sempervivum_tectorum"
+  },
+  {
+    "name": "Sempervivum arachnoideum",
+    "fact": "Sempervivum arachnoideum is known as cobweb houseleek because of fine white threads.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sempervivum_arachnoideum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sempervivum_arachnoideum"
+  },
+  {
+    "name": "Sempervivum montanum",
+    "fact": "Sempervivum montanum has mountain-hardy rosettes that can tolerate cold.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sempervivum_montanum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Sempervivum_montanum"
+  },
+  {
+    "name": "Cotyledon orbiculata",
+    "fact": "Cotyledon orbiculata has scalloped leaves that grow in attractive rosettes.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotyledon_orbiculata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Cotyledon_orbiculata"
+  },
+  {
+    "name": "Cotyledon undulata",
+    "fact": "Cotyledon undulata has powdery blue-grey leaves with wavy margins.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotyledon_undulata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Cotyledon_undulata"
+  },
+  {
+    "name": "Cotyledon tomentosa",
+    "fact": "Cotyledon tomentosa is the fuzzy panda plant with soft, furry leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotyledon_tomentosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Cotyledon_tomentosa"
+  },
+  {
+    "name": "Orostachys malacophylla",
+    "fact": "Orostachys malacophylla has soft gray rosettes that flush pink in sun.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orostachys_malacophylla.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Orostachys_malacophylla"
+  },
+  {
+    "name": "Orostachys spinosa",
+    "fact": "Orostachys spinosa forms spiky cushions of green leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orostachys_spinosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Orostachys_spinosa"
+  },
+  {
+    "name": "Kalanchoe blossfeldiana",
+    "fact": "Kalanchoe blossfeldiana is famous for its bright winter blooms.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_blossfeldiana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Kalanchoe_blossfeldiana"
+  },
+  {
+    "name": "Kalanchoe beharensis",
+    "fact": "Kalanchoe beharensis has large, velvety leaves that resemble elephant ears.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_beharensis.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Kalanchoe_beharensis"
+  },
+  {
+    "name": "Kalanchoe fedtschenkoi",
+    "fact": "Kalanchoe fedtschenkoi has scalloped leaves with pink edges in sunlight.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_fedtschenkoi.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Kalanchoe_fedtschenkoi"
+  },
+  {
+    "name": "Kalanchoe daigremontiana",
+    "fact": "Kalanchoe daigremontiana produces tiny plantlets along the leaf edges.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_daigremontiana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Kalanchoe_daigremontiana"
+  },
+  {
+    "name": "Kalanchoe luciae",
+    "fact": "Kalanchoe luciae has paddle-shaped leaves that turn red in bright sun.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_luciae.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Kalanchoe_luciae"
+  },
+  {
+    "name": "Euphorbia tirucalli",
+    "fact": "Euphorbia tirucalli has pencil-thin stems and a unique succulent form.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_tirucalli.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_tirucalli"
+  },
+  {
+    "name": "Euphorbia milii",
+    "fact": "Euphorbia milii is the crown of thorns with colorful bracts.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_milii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_milii"
+  },
+  {
+    "name": "Euphorbia trigona",
+    "fact": "Euphorbia trigona has upright three-sided stems lined with thorns.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_trigona.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_trigona"
+  },
+  {
+    "name": "Euphorbia ingens",
+    "fact": "Euphorbia ingens is a tall columnar succulent commonly used as a living fence.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_ingens.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_ingens"
+  },
+  {
+    "name": "Euphorbia leuconeura",
+    "fact": "Euphorbia leuconeura can self-seed from its own butterfly-shaped flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_leuconeura.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_leuconeura"
+  },
+  {
+    "name": "Euphorbia lactea",
+    "fact": "Euphorbia lactea has marbled stems and soft spines.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_lactea.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_lactea"
+  },
+  {
+    "name": "Euphorbia flanaganii",
+    "fact": "Euphorbia flanaganii is called dragon bones and has twisting stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_flanaganii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_flanaganii"
+  },
+  {
+    "name": "Euphorbia grandicornis",
+    "fact": "Euphorbia grandicornis has large, zigzag ribs and bold teeth.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_grandicornis.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Euphorbia_grandicornis"
+  },
+  {
+    "name": "Adenium obesum",
+    "fact": "Adenium obesum, the desert rose, has a swollen trunk and vivid blooms.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adenium_obesum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Adenium_obesum"
+  },
+  {
+    "name": "Pachypodium lamerei",
+    "fact": "Pachypodium lamerei has a spiny trunk topped by a crown of narrow leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachypodium_lamerei.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Pachypodium_lamerei"
+  },
+  {
+    "name": "Senecio rowleyanus",
+    "fact": "Senecio rowleyanus is string of pearls with round leaves on trailing stems.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senecio_rowleyanus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Senecio_rowleyanus"
+  },
+  {
+    "name": "Senecio barbertonicus",
+    "fact": "Senecio barbertonicus has silvery-blue trailing stems and yellow flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senecio_barbertonicus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Senecio_barbertonicus"
+  },
+  {
+    "name": "Senecio serpens",
+    "fact": "Senecio serpens is a low-growing succulent with silver-blue leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senecio_serpens.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Senecio_serpens"
+  },
+  {
+    "name": "Aeonium haworthii",
+    "fact": "Aeonium haworthii forms rosettes with purple-edged leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeonium_haworthii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aeonium_haworthii"
+  },
+  {
+    "name": "Aeonium undulatum",
+    "fact": "Aeonium undulatum has large flat rosettes of glossy green leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeonium_undulatum.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aeonium_undulatum"
+  },
+  {
+    "name": "Aeonium canariense",
+    "fact": "Aeonium canariense has toothed leaf edges and bright yellow flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeonium_canariense.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Aeonium_canariense"
+  },
+  {
+    "name": "Beaucarnea recurvata",
+    "fact": "Beaucarnea recurvata, the ponytail palm, stores water in its swollen base.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaucarnea_recurvata.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Beaucarnea_recurvata"
+  },
+  {
+    "name": "Adromischus cristatus",
+    "fact": "Adromischus cristatus has wavy leaves with a scalloped edge.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adromischus_cristatus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Adromischus_cristatus"
+  },
+  {
+    "name": "Adromischus cooperi",
+    "fact": "Adromischus cooperi has translucent spots on thick leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adromischus_cooperi.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Adromischus_cooperi"
+  },
+  {
+    "name": "Fenestraria rhopalophylla",
+    "fact": "Fenestraria rhopalophylla is known as baby toes with see-through leaf tips.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fenestraria_rhopalophylla.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Fenestraria_rhopalophylla"
+  },
+  {
+    "name": "Lithops karasmontana",
+    "fact": "Lithops karasmontana mimics stones and blooms in autumn.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithops_karasmontana.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Lithops_karasmontana"
+  },
+  {
+    "name": "Lithops lesliei",
+    "fact": "Lithops lesliei has two fleshy leaves that blend into the gravel.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithops_lesliei.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Lithops_lesliei"
+  },
+  {
+    "name": "Lithops aucampiae",
+    "fact": "Lithops aucampiae shows bright patterns on its stone-like leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithops_aucampiae.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Lithops_aucampiae"
+  },
+  {
+    "name": "Conophytum calculus",
+    "fact": "Conophytum calculus forms tiny button-shaped clusters.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conophytum_calculus.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Conophytum_calculus"
+  },
+  {
+    "name": "Pleiospilos nelii",
+    "fact": "Pleiospilos nelii is the split rock plant with thick paired leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pleiospilos_nelii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Pleiospilos_nelii"
+  },
+  {
+    "name": "Echeveria runyonii",
+    "fact": "Echeveria runyonii has powdery rosettes with blue-grey leaves.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Echeveria_runyonii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Echeveria_runyonii"
+  },
+  {
+    "name": "Echeveria setosa",
+    "fact": "Echeveria setosa has fuzzy rosettes covered in tiny hairs.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Echeveria_setosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Echeveria_setosa"
+  },
+  {
+    "name": "Echeveria lola",
+    "fact": "Echeveria lola has pink-tinged leaves in a neat rosette.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Echeveria_lola.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Echeveria_lola"
+  },
+  {
+    "name": "Agave bracteosa",
+    "fact": "Agave bracteosa has spineless leaves and a soft, graceful form.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave_bracteosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Agave_bracteosa"
+  },
+  {
+    "name": "Hoya kerrii",
+    "fact": "Hoya kerrii has heart-shaped leaves and waxy flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoya_kerrii.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Hoya_kerrii"
+  },
+  {
+    "name": "Hoya carnosa",
+    "fact": "Hoya carnosa is a trailing wax plant with fragrant star-shaped flowers.",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoya_carnosa.jpg",
+    "source_page": "https://en.wikipedia.org/wiki/Hoya_carnosa"
+  }
+]
